@@ -1,0 +1,96 @@
+### Salvatore Miseo
+
+[English](README.md) | Italiano
+
+AI developer. Porto l'AI dentro il modo in cui le aziende lavorano davvero, e
+la porto in produzione: pipeline agentiche, sistemi RAG, gateway AI e
+integrazioni con ERP, WMS e TMS.
+
+Parto dal processo. Da analista funzionale ho ridisegnato in ottica digitale i
+processi aziendali in oltre 20 progetti presso clienti. Prima ancora ho
+lavorato dieci anni in finanza e real estate: analisi del credito per le PMI,
+rischio e valutazione di un portafoglio immobiliare di circa 5 miliardi di
+euro, analisi degli investimenti, business plan per sviluppi complessi. Questo
+percorso guida il modo in cui costruisco software: i risultati devono essere
+esatti, tracciabili e valere quello che costano.
+
+#### Di cosa mi occupo
+
+- **Pipeline agentiche in produzione** - una piattaforma multi-tenant che
+  riconcilia fatture passive, ordini e prove di consegna con i costi dell'ERP,
+  con gli LLM come motore decisionale e una persona nel ciclo di controllo.
+- **Integrazioni enterprise** - API e connettori verso ERP, WMS e TMS, basati
+  su contratti dati versionati, livelli e adattatori.
+- **AI documentale** - estrazione agentica da documenti complessi; ricerca per
+  un progetto finanziato dal programma iNEST (PNRR) sull'AI per la gestione
+  documentale.
+
+Lavoro spec-driven e contract-first, a sprint.
+
+#### Progetti privati
+
+**Piattaforma di orchestrazione di workflow AI** - in sviluppo, verso la
+maturità. Workflow di automazione serviti come API di livello enterprise: un
+workflow entra in un registro e diventa un endpoint autenticato, con permessi,
+quote su più livelli, esecuzioni durevoli e tentativi automatici. Contratti su
+input, output e ciclo di vita; consumi misurati in unità di lavoro per la
+fatturazione; audit e pseudonimizzazione GDPR; white-label per azienda. Il
+motore di automazione è una scelta di configurazione, collegato tramite
+adattatori. Prossimi passi: parsing strutturato dei documenti e
+anonimizzazione dei dati personali, che intendo rilasciare come servizio open
+source separato scritto in Rust.
+
+**Help desk aziendale con RAG** - piattaforma di conoscenza multi-tenant per
+aziende e reparti, con accesso basato sui ruoli, un hub della base di
+conoscenza e un agente AI di help desk. FastAPI, React. MVP funzionante; il
+prossimo passo è portare il database vettoriale su Qdrant.
+
+**Servizio di autenticazione enterprise** - progettato insieme alle analisi di
+sicurezza, di architettura e GDPR, compreso il registro dei trattamenti.
+FastAPI.
+
+#### Open source
+
+**[Fairmark](https://github.com/salvo8519/fairmark)** - Motore di valutazione
+deterministico per analisti e agenti AI. Il modello legge e scrive, Fairmark
+fa i calcoli: esatti, riproducibili, tracciabili. Core in Rust, SDK Python,
+MCP.
+[Documentazione](https://salvo8519.github.io/fairmark/) ·
+[PyPI](https://pypi.org/project/fairmark/) ·
+[crates.io](https://crates.io/crates/fairmark-core)
+
+**[PLCLake](https://github.com/salvo8519/plclake)** - Telemetria industriale e
+lakehouse per il machine learning. I dati in tempo reale di PLC, macchine CNC
+e contatori di energia passano da un edge gateway e diventano allarmi in tempo
+reale e dataset puliti per Grafana, Power BI e manutenzione predittiva. Gira
+on-premise, in reti isolate o su Kubernetes. TypeScript, React, PostgreSQL,
+edge in Python. v1.0.
+[Documentazione](https://salvo8519.github.io/plclake/)
+
+**[Keelstone](https://github.com/salvo8519/keelstone)** - Template FastAPI
+enterprise, pronto dal primo giorno: tenant separati dal database, single
+sign-on, contratto API versionato e un livello per gli agenti, ognuno
+garantito da test. Copier, Docker, Kubernetes. Pre-release.
+[Documentazione](https://salvo8519.github.io/keelstone/)
+
+**[Wayloop](https://github.com/salvo8519/wayloop)** - Ciclo agentico
+spec-driven per interi progetti software: dall'idea al codice integrato, nelle
+tue issue, con le persone ai punti di controllo. Core in Rust. Pre-alpha.
+[Documentazione](https://salvo8519.github.io/wayloop/)
+
+#### Stack
+
+Python (FastAPI, asyncio) · Rust · TypeScript / React · PostgreSQL · Redis ·
+Celery / RabbitMQ · Docker · Kubernetes · LangGraph · LangChain · LiteLLM ·
+Langfuse · Qdrant / pgvector · MCP
+
+#### Formazione
+
+Master in Real Estate Finance, SDA Bocconi – MIP Politecnico di Milano ·
+Laurea in Scienze dell'Economia e Amministrazione d'Azienda, Università di
+Salerno
+
+#### Contatti
+
+[LinkedIn](https://www.linkedin.com/in/salvatore-miseo-72881a134) ·
+Salerno · Italiano, inglese

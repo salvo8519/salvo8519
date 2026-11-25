@@ -1,5 +1,7 @@
 ### Salvatore Miseo
 
+English | [Italiano](README.it.md)
+
 AI developer. I bring AI into how companies actually work, and take it to
 production: agentic pipelines, RAG systems, AI gateways and integrations with
 ERP, WMS and TMS.
@@ -53,6 +55,19 @@ the math: exact, reproducible, traceable. Rust core, Python SDK, MCP.
 [PyPI](https://pypi.org/project/fairmark/) ·
 [crates.io](https://crates.io/crates/fairmark-core)
 
+**[PLCLake](https://github.com/salvo8519/plclake)** - Industrial telemetry and
+ML lakehouse. Live data from PLCs, CNC machines and energy meters, through an
+edge gateway, into real-time alerts and clean datasets for Grafana, Power BI
+and predictive maintenance. Runs on-premise, air-gapped or on Kubernetes.
+TypeScript, React, PostgreSQL, Python edge. v1.0.
+[Docs](https://salvo8519.github.io/plclake/)
+
+**[Keelstone](https://github.com/salvo8519/keelstone)** - Enterprise FastAPI
+template, ready on day one: tenants segregated by the database, single
+sign-on, a versioned API contract and an agent layer, each guarded by tests.
+Copier, Docker, Kubernetes. Pre-release.
+[Docs](https://salvo8519.github.io/keelstone/)
+
 **[Wayloop](https://github.com/salvo8519/wayloop)** - Spec-driven agentic loop
 for whole software projects: from idea to merged code, in your issues, with
 humans at the gates. Rust core. Pre-alpha.
@@ -60,8 +75,9 @@ humans at the gates. Rust core. Pre-alpha.
 
 #### Stack
 
-Python (FastAPI, asyncio) · Rust · PostgreSQL · Redis · Celery / RabbitMQ ·
-Docker · LangGraph · LangChain · LiteLLM · Langfuse · Qdrant / pgvector · MCP
+Python (FastAPI, asyncio) · Rust · TypeScript / React · PostgreSQL · Redis ·
+Celery / RabbitMQ · Docker · Kubernetes · LangGraph · LangChain · LiteLLM ·
+Langfuse · Qdrant / pgvector · MCP
 
 #### Background
 
