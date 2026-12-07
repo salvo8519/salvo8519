@@ -49,7 +49,7 @@ learning. Runs on-premise, air-gapped or on Kubernetes. TypeScript, React,
 PostgreSQL, Python edge. v1.0.
 [Docs](https://salvo8519.github.io/plclake/)
 
-<a href="https://salvo8519.github.io/plclake/"><img src="https://raw.githubusercontent.com/salvo8519/plclake/main/docs/assets/screenshots/01-live-console-en.png" alt="PLCLake live console" width="720"></a>
+<a href="https://salvo8519.github.io/plclake/"><img src="https://raw.githubusercontent.com/salvo8519/plclake/main/docs/_shared/assets/screenshots/01-live-console-en.png" alt="PLCLake live console" width="720"></a>
 
 **[CronForge](https://github.com/salvo8519/cronforge)** - Self-hosted control
 plane for scheduled jobs and business workflows: schedules that follow

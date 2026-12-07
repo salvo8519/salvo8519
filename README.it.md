@@ -52,7 +52,7 @@ Gira on-premise, in reti isolate o su Kubernetes. TypeScript, React,
 PostgreSQL, edge in Python. v1.0.
 [Documentazione](https://salvo8519.github.io/plclake/)
 
-<a href="https://salvo8519.github.io/plclake/"><img src="https://raw.githubusercontent.com/salvo8519/plclake/main/docs/assets/screenshots/01-live-console-en.png" alt="Console in tempo reale di PLCLake" width="720"></a>
+<a href="https://salvo8519.github.io/plclake/"><img src="https://raw.githubusercontent.com/salvo8519/plclake/main/docs/_shared/assets/screenshots/01-live-console-en.png" alt="Console in tempo reale di PLCLake" width="720"></a>
 
 **[CronForge](https://github.com/salvo8519/cronforge)** - Piattaforma
 self-hosted per governare job pianificati e workflow aziendali: pianificazioni
