@@ -23,7 +23,54 @@ I build software: results must be exact, traceable and worth what they cost.
 - **Document AI** - agentic extraction from complex documents; research for a
   project funded by the iNEST programme (PNRR) on AI for document management.
 
-I work spec-driven and contract-first, in sprints.
+#### How I work
+
+From a notebook to production, one contract at a time: explore the problem on
+real data and measure the result; turn what works into a tested library with
+a written contract; expose it to agents and existing systems through MCP and
+APIs; deploy it with observability, access control and audit. Spec-driven and
+contract-first, in sprints.
+
+#### Open source
+
+**[Fairmark](https://github.com/salvo8519/fairmark)** - Deterministic valuation
+engine for analysts and AI agents. The model reads and writes, Fairmark does
+the math: exact, reproducible, traceable. Rust core, Python SDK, MCP.
+[Docs](https://salvo8519.github.io/fairmark/) ·
+[PyPI](https://pypi.org/project/fairmark/) ·
+[crates.io](https://crates.io/crates/fairmark-core)
+
+**[PLCLake](https://github.com/salvo8519/plclake)** - Industrial data
+connector. Collects live data from PLCs, CNC machines and energy meters
+through an edge gateway (Modbus TCP, OPC UA, MQTT Sparkplug B, HTTP),
+catalogues machines and their signals, validates and stores the data, raises
+alerts, and publishes clean datasets for Grafana, Power BI and machine
+learning. Runs on-premise, air-gapped or on Kubernetes. TypeScript, React,
+PostgreSQL, Python edge. v1.0.
+[Docs](https://salvo8519.github.io/plclake/)
+
+<a href="https://salvo8519.github.io/plclake/"><img src="https://raw.githubusercontent.com/salvo8519/plclake/main/docs/assets/screenshots/01-live-console-en.png" alt="PLCLake live console" width="720"></a>
+
+**[CronForge](https://github.com/salvo8519/cronforge)** - Self-hosted control
+plane for scheduled jobs and business workflows: schedules that follow
+holiday calendars, multi-step workflows, live logs, a failure queue with
+replay, an encrypted vault, a role matrix and a tamper-evident audit trail.
+Remote agents reach private networks without opening inbound ports.
+TypeScript, React, PostgreSQL, NATS, Rust runner. v1.0.
+[Docs](https://salvo8519.github.io/cronforge/)
+
+<a href="https://salvo8519.github.io/cronforge/"><img src="https://raw.githubusercontent.com/salvo8519/cronforge/main/docs-site/assets/screen-dashboard.png" alt="CronForge dashboard" width="720"></a>
+
+**[Keelstone](https://github.com/salvo8519/keelstone)** - Enterprise FastAPI
+template, ready on day one: tenants segregated by the database, single
+sign-on, a versioned API contract and an agent layer, each guarded by tests.
+Copier, Docker, Kubernetes. Pre-release.
+[Docs](https://salvo8519.github.io/keelstone/)
+
+**[Wayloop](https://github.com/salvo8519/wayloop)** - Spec-driven agentic loop
+for whole software projects: from idea to merged code, in your issues, with
+humans at the gates. Rust core. Pre-alpha.
+[Docs](https://salvo8519.github.io/wayloop/)
 
 #### Private projects
 
@@ -45,43 +92,6 @@ vector store to Qdrant.
 **Enterprise authentication service** - designed together with its
 security, architecture and GDPR analyses, including a record of processing
 activities. FastAPI.
-
-#### Open source
-
-**[Fairmark](https://github.com/salvo8519/fairmark)** - Deterministic valuation
-engine for analysts and AI agents. The model reads and writes, Fairmark does
-the math: exact, reproducible, traceable. Rust core, Python SDK, MCP.
-[Docs](https://salvo8519.github.io/fairmark/) ·
-[PyPI](https://pypi.org/project/fairmark/) ·
-[crates.io](https://crates.io/crates/fairmark-core)
-
-**[PLCLake](https://github.com/salvo8519/plclake)** - Industrial data
-connector. Collects live data from PLCs, CNC machines and energy meters
-through an edge gateway (Modbus TCP, OPC UA, MQTT Sparkplug B, HTTP),
-catalogues machines and their signals, validates and stores the data, raises
-alerts, and publishes clean datasets for Grafana, Power BI and machine
-learning. Runs on-premise, air-gapped or on Kubernetes. TypeScript, React,
-PostgreSQL, Python edge. v1.0.
-[Docs](https://salvo8519.github.io/plclake/)
-
-**[CronForge](https://github.com/salvo8519/cronforge)** - Self-hosted control
-plane for scheduled jobs and business workflows: schedules that follow
-holiday calendars, multi-step workflows, live logs, a failure queue with
-replay, an encrypted vault, a role matrix and a tamper-evident audit trail.
-Remote agents reach private networks without opening inbound ports.
-TypeScript, React, PostgreSQL, NATS, Rust runner. v1.0.
-[Docs](https://salvo8519.github.io/cronforge/)
-
-**[Keelstone](https://github.com/salvo8519/keelstone)** - Enterprise FastAPI
-template, ready on day one: tenants segregated by the database, single
-sign-on, a versioned API contract and an agent layer, each guarded by tests.
-Copier, Docker, Kubernetes. Pre-release.
-[Docs](https://salvo8519.github.io/keelstone/)
-
-**[Wayloop](https://github.com/salvo8519/wayloop)** - Spec-driven agentic loop
-for whole software projects: from idea to merged code, in your issues, with
-humans at the gates. Rust core. Pre-alpha.
-[Docs](https://salvo8519.github.io/wayloop/)
 
 #### Stack
 
