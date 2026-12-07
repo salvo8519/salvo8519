@@ -59,13 +59,23 @@ MCP.
 [PyPI](https://pypi.org/project/fairmark/) ·
 [crates.io](https://crates.io/crates/fairmark-core)
 
-**[PLCLake](https://github.com/salvo8519/plclake)** - Telemetria industriale e
-lakehouse per il machine learning. I dati in tempo reale di PLC, macchine CNC
-e contatori di energia passano da un edge gateway e diventano allarmi in tempo
-reale e dataset puliti per Grafana, Power BI e manutenzione predittiva. Gira
-on-premise, in reti isolate o su Kubernetes. TypeScript, React, PostgreSQL,
-edge in Python. v1.0.
+**[PLCLake](https://github.com/salvo8519/plclake)** - Connettore per i dati
+industriali. Raccoglie in tempo reale i dati di PLC, macchine CNC e contatori
+di energia tramite un edge gateway (Modbus TCP, OPC UA, MQTT Sparkplug B,
+HTTP), cataloga le macchine e i loro segnali, valida e archivia i dati, genera
+allarmi e pubblica dataset puliti per Grafana, Power BI e il machine learning.
+Gira on-premise, in reti isolate o su Kubernetes. TypeScript, React,
+PostgreSQL, edge in Python. v1.0.
 [Documentazione](https://salvo8519.github.io/plclake/)
+
+**[CronForge](https://github.com/salvo8519/cronforge)** - Piattaforma
+self-hosted per governare job pianificati e workflow aziendali: pianificazioni
+che rispettano i calendari delle festività, workflow a più passaggi, log in
+tempo reale, coda dei fallimenti con riesecuzione, vault cifrato, matrice dei
+ruoli e audit a prova di manomissione. Gli agenti remoti raggiungono le reti
+private senza aprire porte in ingresso. TypeScript, React, PostgreSQL, NATS,
+runner in Rust. v1.0.
+[Documentazione](https://salvo8519.github.io/cronforge/)
 
 **[Keelstone](https://github.com/salvo8519/keelstone)** - Template FastAPI
 enterprise, pronto dal primo giorno: tenant separati dal database, single
@@ -81,7 +91,7 @@ tue issue, con le persone ai punti di controllo. Core in Rust. Pre-alpha.
 #### Stack
 
 Python (FastAPI, asyncio) · Rust · TypeScript / React · PostgreSQL · Redis ·
-Celery / RabbitMQ · Docker · Kubernetes · LangGraph · LangChain · LiteLLM ·
+Celery / RabbitMQ · NATS · Docker · Kubernetes · LangGraph · LangChain · LiteLLM ·
 Langfuse · Qdrant / pgvector · MCP
 
 #### Formazione

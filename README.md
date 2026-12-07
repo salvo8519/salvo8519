@@ -55,12 +55,22 @@ the math: exact, reproducible, traceable. Rust core, Python SDK, MCP.
 [PyPI](https://pypi.org/project/fairmark/) ·
 [crates.io](https://crates.io/crates/fairmark-core)
 
-**[PLCLake](https://github.com/salvo8519/plclake)** - Industrial telemetry and
-ML lakehouse. Live data from PLCs, CNC machines and energy meters, through an
-edge gateway, into real-time alerts and clean datasets for Grafana, Power BI
-and predictive maintenance. Runs on-premise, air-gapped or on Kubernetes.
-TypeScript, React, PostgreSQL, Python edge. v1.0.
+**[PLCLake](https://github.com/salvo8519/plclake)** - Industrial data
+connector. Collects live data from PLCs, CNC machines and energy meters
+through an edge gateway (Modbus TCP, OPC UA, MQTT Sparkplug B, HTTP),
+catalogues machines and their signals, validates and stores the data, raises
+alerts, and publishes clean datasets for Grafana, Power BI and machine
+learning. Runs on-premise, air-gapped or on Kubernetes. TypeScript, React,
+PostgreSQL, Python edge. v1.0.
 [Docs](https://salvo8519.github.io/plclake/)
+
+**[CronForge](https://github.com/salvo8519/cronforge)** - Self-hosted control
+plane for scheduled jobs and business workflows: schedules that follow
+holiday calendars, multi-step workflows, live logs, a failure queue with
+replay, an encrypted vault, a role matrix and a tamper-evident audit trail.
+Remote agents reach private networks without opening inbound ports.
+TypeScript, React, PostgreSQL, NATS, Rust runner. v1.0.
+[Docs](https://salvo8519.github.io/cronforge/)
 
 **[Keelstone](https://github.com/salvo8519/keelstone)** - Enterprise FastAPI
 template, ready on day one: tenants segregated by the database, single
@@ -76,7 +86,7 @@ humans at the gates. Rust core. Pre-alpha.
 #### Stack
 
 Python (FastAPI, asyncio) · Rust · TypeScript / React · PostgreSQL · Redis ·
-Celery / RabbitMQ · Docker · Kubernetes · LangGraph · LangChain · LiteLLM ·
+Celery / RabbitMQ · NATS · Docker · Kubernetes · LangGraph · LangChain · LiteLLM ·
 Langfuse · Qdrant / pgvector · MCP
 
 #### Background
