@@ -25,11 +25,16 @@ I build software: results must be exact, traceable and worth what they cost.
 
 #### How I work
 
-From a notebook to production, one contract at a time: explore the problem on
-real data and measure the result; turn what works into a tested library with
-a written contract; expose it to agents and existing systems through MCP and
-APIs; deploy it with observability, access control and audit. Spec-driven and
-contract-first, in sprints.
+The process and the business model come first. AI has removed the old
+bottlenecks of development; an engineering method is what turns a fast
+prototype into production software that scales. From the real problem to
+production: analyse the
+real problem with the people who do the work; study the processes and data
+flows; turn the needs into written requirements; decide the architecture,
+contracts and security first; build a rapid prototype on real data and
+validate it with users; take it to production so it scales, with
+observability, access control and audit. I develop with coding agents,
+spec-driven and contract-first, in sprints.
 
 #### Open source
 

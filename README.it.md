@@ -27,11 +27,16 @@ esatti, tracciabili e valere quello che costano.
 
 #### Come lavoro
 
-Dal notebook alla produzione, un contratto alla volta: esploro il problema su
-dati reali e misuro il risultato; trasformo ciò che funziona in una libreria
-testata con un contratto scritto; la espongo agli agenti e ai sistemi esistenti
-tramite MCP e API; la porto in produzione con osservabilità, controllo degli
-accessi e audit. Spec-driven e contract-first, a sprint.
+Il processo e il modello di business vengono prima di tutto. L'AI ha
+eliminato i vecchi colli di bottiglia dello sviluppo; il metodo
+ingegneristico è ciò che trasforma un prototipo veloce in software di
+produzione che scala. Dal problema reale alla produzione: analizzo il
+problema reale insieme a chi fa il lavoro; studio processi e flussi di dati;
+trasformo le esigenze in requisiti scritti; decido prima architettura,
+contratti e sicurezza; costruisco un prototipo rapido su dati reali e lo
+valido con gli utenti; lo porto in produzione perché scali, con
+osservabilità, controllo degli accessi e audit. Sviluppo con agenti di
+programmazione, partendo da specifiche e contratti, a sprint.
 
 #### Open source
 
