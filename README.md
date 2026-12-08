@@ -51,17 +51,27 @@ through an edge gateway (Modbus TCP, OPC UA, MQTT Sparkplug B, HTTP),
 catalogues machines and their signals, validates and stores the data, raises
 alerts, and publishes clean datasets for Grafana, Power BI and machine
 learning. Runs on-premise, air-gapped or on Kubernetes. TypeScript, React,
-PostgreSQL, Python edge. v1.0.
+PostgreSQL, Python edge.
 [Docs](https://salvo8519.github.io/plclake/)
 
 <a href="https://salvo8519.github.io/plclake/"><img src="https://raw.githubusercontent.com/salvo8519/plclake/main/docs/assets/showcase.png" alt="PLCLake live console" width="720"></a>
+
+**[SiftLake](https://github.com/salvo8519/siftlake)** - Data ingestion with
+contracts. Feeds from SFTP, FTP, HTTP, S3, SQL databases, local folders or
+webhooks, in eight file formats, are validated against data contracts;
+invalid records go to quarantine and can be replayed before they reach the
+validated datasets, exposed through a versioned REST API. TypeScript, Go,
+Rust, PostgreSQL.
+[Docs](https://salvo8519.github.io/siftlake/)
+
+<a href="https://salvo8519.github.io/siftlake/"><img src="https://raw.githubusercontent.com/salvo8519/siftlake/main/docs/assets/showcase.png" alt="SiftLake operations dashboard" width="720"></a>
 
 **[CronForge](https://github.com/salvo8519/cronforge)** - Self-hosted control
 plane for scheduled jobs and business workflows: schedules that follow
 holiday calendars, multi-step workflows, live logs, a failure queue with
 replay, an encrypted vault, a role matrix and a tamper-evident audit trail.
 Remote agents reach private networks without opening inbound ports.
-TypeScript, React, PostgreSQL, NATS, Rust runner. v1.0.
+TypeScript, React, PostgreSQL, NATS, Rust runner.
 [Docs](https://salvo8519.github.io/cronforge/)
 
 <a href="https://salvo8519.github.io/cronforge/"><img src="https://raw.githubusercontent.com/salvo8519/cronforge/main/docs/assets/showcase.png" alt="CronForge dashboard" width="720"></a>

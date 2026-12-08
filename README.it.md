@@ -54,10 +54,20 @@ di energia tramite un edge gateway (Modbus TCP, OPC UA, MQTT Sparkplug B,
 HTTP), cataloga le macchine e i loro segnali, valida e archivia i dati, genera
 allarmi e pubblica dataset puliti per Grafana, Power BI e il machine learning.
 Gira on-premise, in reti isolate o su Kubernetes. TypeScript, React,
-PostgreSQL, edge in Python. v1.0.
+PostgreSQL, edge in Python.
 [Documentazione](https://salvo8519.github.io/plclake/)
 
 <a href="https://salvo8519.github.io/plclake/"><img src="https://raw.githubusercontent.com/salvo8519/plclake/main/docs/assets/showcase.png" alt="Console in tempo reale di PLCLake" width="720"></a>
+
+**[SiftLake](https://github.com/salvo8519/siftlake)** - Acquisizione dati con
+contratti. I flussi da SFTP, FTP, HTTP, S3, database SQL, cartelle locali o
+webhook, in otto formati di file, vengono validati da contratti sui dati; i
+record non validi finiscono in quarantena e si possono rielaborare prima di
+arrivare ai dataset validati, esposti tramite un'API REST versionata.
+TypeScript, Go, Rust, PostgreSQL.
+[Documentazione](https://salvo8519.github.io/siftlake/)
+
+<a href="https://salvo8519.github.io/siftlake/"><img src="https://raw.githubusercontent.com/salvo8519/siftlake/main/docs/assets/showcase.png" alt="Dashboard operativa di SiftLake" width="720"></a>
 
 **[CronForge](https://github.com/salvo8519/cronforge)** - Piattaforma
 self-hosted per governare job pianificati e workflow aziendali: pianificazioni
@@ -65,7 +75,7 @@ che rispettano i calendari delle festività, workflow a più passaggi, log in
 tempo reale, coda dei fallimenti con riesecuzione, vault cifrato, matrice dei
 ruoli e audit a prova di manomissione. Gli agenti remoti raggiungono le reti
 private senza aprire porte in ingresso. TypeScript, React, PostgreSQL, NATS,
-runner in Rust. v1.0.
+runner in Rust.
 [Documentazione](https://salvo8519.github.io/cronforge/)
 
 <a href="https://salvo8519.github.io/cronforge/"><img src="https://raw.githubusercontent.com/salvo8519/cronforge/main/docs/assets/showcase.png" alt="CronForge dashboard" width="720"></a>
