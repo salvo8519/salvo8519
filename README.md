@@ -1,6 +1,6 @@
 ### Salvatore Miseo
 
-English | [Italiano](README.it.md)
+English | [Italiano](README.it.md) · Portfolio: [salvo8519.github.io](https://salvo8519.github.io/)
 
 AI developer. I bring AI into how companies actually work, and take it to
 production: agentic pipelines, RAG systems, AI gateways and integrations with
@@ -108,5 +108,6 @@ Degree in Economics and Business Administration, University of Salerno
 
 #### Contact
 
+[Portfolio](https://salvo8519.github.io/) ·
 [LinkedIn](https://www.linkedin.com/in/salvatore-miseo-72881a134) ·
 Salerno, Italy · Italian, English
