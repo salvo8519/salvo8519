@@ -49,7 +49,7 @@ learning. Runs on-premise, air-gapped or on Kubernetes. TypeScript, React,
 PostgreSQL, Python edge. v1.0.
 [Docs](https://salvo8519.github.io/plclake/)
 
-<a href="https://salvo8519.github.io/plclake/"><img src="https://raw.githubusercontent.com/salvo8519/plclake/main/docs/_shared/assets/screenshots/01-live-console-en.png" alt="PLCLake live console" width="720"></a>
+<a href="https://salvo8519.github.io/plclake/"><img src="https://raw.githubusercontent.com/salvo8519/plclake/main/docs/assets/showcase.png" alt="PLCLake live console" width="720"></a>
 
 **[CronForge](https://github.com/salvo8519/cronforge)** - Self-hosted control
 plane for scheduled jobs and business workflows: schedules that follow
@@ -59,13 +59,15 @@ Remote agents reach private networks without opening inbound ports.
 TypeScript, React, PostgreSQL, NATS, Rust runner. v1.0.
 [Docs](https://salvo8519.github.io/cronforge/)
 
-<a href="https://salvo8519.github.io/cronforge/"><img src="https://raw.githubusercontent.com/salvo8519/cronforge/main/docs-site/assets/screen-dashboard.png" alt="CronForge dashboard" width="720"></a>
+<a href="https://salvo8519.github.io/cronforge/"><img src="https://raw.githubusercontent.com/salvo8519/cronforge/main/docs/assets/showcase.png" alt="CronForge dashboard" width="720"></a>
 
 **[Keelstone](https://github.com/salvo8519/keelstone)** - Enterprise FastAPI
 template, ready on day one: tenants segregated by the database, single
 sign-on, a versioned API contract and an agent layer, each guarded by tests.
 Copier, Docker, Kubernetes. Pre-release.
 [Docs](https://salvo8519.github.io/keelstone/)
+
+<a href="https://salvo8519.github.io/keelstone/"><img src="https://raw.githubusercontent.com/salvo8519/keelstone/main/docs/assets/showcase.png" alt="Keelstone: API keys of a generated project" width="720"></a>
 
 **[Wayloop](https://github.com/salvo8519/wayloop)** - Spec-driven agentic loop
 for whole software projects: from idea to merged code, in your issues, with
